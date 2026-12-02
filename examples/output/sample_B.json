@@ -1,0 +1,18 @@
+{
+  "sample_id": "sample_B",
+  "rows": 3,
+  "columns": {
+    "feature_1": {
+      "n_numeric": 3,
+      "mean": 3.0,
+      "min": 1.0,
+      "max": 5.0
+    },
+    "feature_2": {
+      "n_numeric": 2,
+      "mean": 3.0,
+      "min": 2.0,
+      "max": 4.0
+    }
+  }
+}

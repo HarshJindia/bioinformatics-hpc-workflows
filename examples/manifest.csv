@@ -1,0 +1,4 @@
+sample_id,input_csv
+sample_A,inputs/sample_A.csv
+sample_B,inputs/sample_B.csv
+sample_C,inputs/sample_C.csv
