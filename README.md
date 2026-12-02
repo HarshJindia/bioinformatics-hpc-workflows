@@ -38,3 +38,7 @@ The example manifest has three rows; set the array range to match your own manif
 - `tests/`: checks for invalid manifests and independent task outputs
 
 The workflow is a reusable example of HPC organization, not a clinical analysis pipeline. No unpublished research data or internal infrastructure details are included.
+
+## Development history
+
+The underlying research workflow predates this public repository. Related original analysis scripts in the HPC source archive have recorded last-modified dates of **November 20, 2026**. The portable implementation, synthetic demonstration and documentation were prepared for public release on **December 2, 2026**. Git commits record the portfolio publication and refactoring rather than the dates of the original research. Archive timestamps indicate recorded source-file modification dates, not a complete version history.
