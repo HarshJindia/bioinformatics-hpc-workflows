@@ -1,0 +1,3 @@
+repository	archive_date	file	source_line_range	original_source_sha256
+bioinformatics-hpc-workflows	2026-11-20	snapshots/bioinformatics-hpc-workflows/2026-11-20/scheduler_resource_excerpt.sh	5-9	f148152370104056452252a6f6680e00dd07a922650ad479ced2e0b77fda943d
+bioinformatics-hpc-workflows	2026-11-20	snapshots/bioinformatics-hpc-workflows/2026-11-20/shell_and_modules_excerpt.sh	12-16	f148152370104056452252a6f6680e00dd07a922650ad479ced2e0b77fda943d
