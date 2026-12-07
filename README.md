@@ -1,6 +1,6 @@
 # Reproducible bioinformatics HPC workflows
 
-A portable SLURM job-array pattern for manifest-driven analysis. Each task validates its sample identifier, reads a separate numerical table and creates an independent JSON QC summary; no institutional paths or scheduler allocation information are hard-coded.
+This is an example of how to organize an HPC analysis with a SLURM job array. Each job reads one sample from a manifest, checks the input and writes its own QC summary as JSON. The paths and scheduler settings can be changed for a different computing environment.
 
 ## Workflow
 
@@ -37,8 +37,8 @@ The example manifest has three rows; set the array range to match your own manif
 - `examples/`: synthetic inputs, manifest and expected outputs
 - `tests/`: checks for invalid manifests and independent task outputs
 
-The workflow is a reusable example of HPC organization, not a clinical analysis pipeline. No unpublished research data or internal infrastructure details are included.
+The included tables are simulated so the workflow can be tested without research data. Internal infrastructure details are not included.
 
-## Development history
+## Source notes
 
-The underlying research workflow predates this public repository. Related original analysis scripts in the HPC source archive have recorded last-modified dates of **November 20, 2026**. The portable implementation, synthetic demonstration and documentation were prepared for public release on **December 2, 2026**. Git commits record the portfolio publication and refactoring rather than the dates of the original research. Archive timestamps indicate recorded source-file modification dates, not a complete version history.
+This example was adapted from earlier HPC workflows and uses public or simulated inputs. The [source history](historical-source/README.md) records the original file timestamps; Git commits record the public release.
